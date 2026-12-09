@@ -97,6 +97,15 @@ Visual design
 
 The look is meant to feel like a family album: warm paper-toned backgrounds, a deep green as the main color, maroon as the second color, and a book typeface (Literata) for the words that are spoken aloud or read as story. The interface text uses Inter.
 
+## How Lifelines compares
+
+Most family story services ask the elder to answer prompts alone, by email, phone or voice link, and turn the answers into a book. Lifelines is built for a family member and an elder to sit down together, with the method guiding the interviewer in the moment.
+
+- **StoryCorps** is the closest in spirit: a free, trusted tool for recording a conversation with a loved one. It is designed around a single conversation and helps you prepare questions beforehand. Lifelines follows a whole life across several sittings, supports the interviewer during the conversation with probes, silence and grief guidance, and gives the elder story-by-story control instead of the option to archive recordings publicly.
+- **Storyworth and Remento** are the usual gift purchases. The elder writes or records answers alone, and the family receives a printed book. Lifelines makes the telling something families do together, keeps the elder's exact words alongside a lightly edited version, and does not use AI to rewrite their story.
+- **Prompt-and-record apps** (such as OverBiscuits and A Lasting Tale) offer question banks organized by life stage. Lifelines adds the parts of the life history method those apps leave out: follow-up probes, recorded consent, off-the-record and removal controls, and an archive that documents the elder's choices.
+- **HereAfter AI** uses an AI interviewer and lets family "talk to" a loved one's recorded voice afterward. Lifelines takes the opposite approach: a person does the listening, and the elder's words stay exactly as they chose to share them.
+
 **Status**
 
 This is an early design prototype. The screens can be clicked through, but nothing is built yet: no recording, transcription or file export.
