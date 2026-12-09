@@ -6,6 +6,7 @@ Lifelines: Helping Families Record Their Elders' Life Stories
 Lifelines is a phone app that helps family members record the life stories of the elders in their family. It guides them through a careful, respectful interview that follows the life course, and it turns the recordings into keepsakes the family can hold onto.
 
 Design prototype: Life History Interview App
+
 **Where this comes from**
 
 
