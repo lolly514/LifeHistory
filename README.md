@@ -64,7 +64,7 @@ Who else?
 Then what?
 Tapping a probe shows the words to say and bookmarks the moment in the recording. The screen also has a listening tip, a Pause button, an Off record button that truly stops saving, and an "A hard moment" button for grief (see below).
 Listen back together. The interviewer plays the session back to the elder story by story, and the elder decides whether each one is kept, shared with close family only, or removed. Off-the-record gaps appear only as gaps. A removal is noted with a date ("Removed at her request · [date]"). The audio is deleted, but the note stays in the record.
-Her life story, to read. A readable version of the stories the elder has approved, with a play button for each so readers can hear the elder tell it. A toggle switches between the elder's exact words (the transcript) and a lightly edited version the elder has approved.
+Her life story, to read. A readable version of the stories the elder has approved, with a play button for each so readers can hear the elder tell it. A toggle switches between the elder's exact words (the full transcript) and a cleaned-up version, in which only ums, uhs and accidental repeats of words or phrases are taken out. Nothing is reworded, reordered or corrected, and the elder's own way of speaking stays. Before the cleaned-up version is saved, the family member can check every removal, shown struck through, and tap any one to put it back. This matters for repeats that carry meaning, such as a quoted "yes, Mama, yes, Mama."
 Keep a copy. The family saves files they own, which open without the app:
 a printable life story (PDF)
 the recordings (MP3)
