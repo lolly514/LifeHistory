@@ -1,12 +1,13 @@
 Lifelines: Helping Families Record Their Elders' Life Stories
 [Life History Interview App: design prototype](https://claude.ai/artifact/HeYZw13GucamVWsXjEAiZG)
 
-Working title.
+**Working title.**
 
 Lifelines is a phone app that helps family members record the life stories of the elders in their family. It guides them through a careful, respectful interview that follows the life course, and it turns the recordings into keepsakes the family can hold onto.
 
 Design prototype: Life History Interview App
 **Where this comes from**
+
 
 I am an anthropologist. For my dissertation research, Relanzamiento of Nicaragua's Christian Base Communities Forging New Models of Church and Society for the Twenty-First Century (University of New Mexico, 2018), I used life history narrative as one of my research methods. Life history interviewing asks a person to tell their life in their own words, roughly from beginning to end. The interviewer's job is to listen closely, follow the person's lead and draw out detail, not to fill in a questionnaire.
 
@@ -15,6 +16,7 @@ Since finishing that work, I have been thinking about how to break the method do
 The app does not try to make family members into researchers. It gives them structure, gentle prompts and a few listening habits that make a real difference, and it protects the elder's control over their own story at every step.
 
 **Principles carried over from the method**
+
 Chronological life stages. The interview moves through the life course one chapter at a time, with one chapter per sitting. This gives both people a clear map and lets memories build on each other.
 Listening more than asking. Silence is a tool. After the elder stops speaking, the interviewer waits a slow count of five before going on, because the memory that matters often comes after the pause.
 Scenes, not summaries. Prompts ask for concrete scenes ("Walk me through the front door of the house you grew up in") rather than general questions ("What was your childhood like?").
